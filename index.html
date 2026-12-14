@@ -2,9 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
- <!-- FAVICON AGREGADO AQUÍ 💍 -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💍</text></svg>">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Nuestra Boda - Ericka & Omar</title>
   
   <!-- Fuentes Google Fonts -->
@@ -50,7 +48,6 @@
       width: 100%;
       max-width: 420px;
       height: 100vh;
-      height: 100dvh; /* Se adapta dinámicamente descontando las barras de navegación */
       max-height: 900px;
       background: radial-gradient(circle at 50% 30%, #fbf5f2 0%, #ecdcd7 100%);
       position: relative;
@@ -315,13 +312,13 @@
     /* =========================================================
        2. TARJETA PRINCIPAL Y MARCO BOTÁNICO ARTÍSTICO
        ========================================================= */
-.main-invitation-view {
+    .main-invitation-view {
       position: absolute;
       inset: 0;
       overflow-y: hidden;
       opacity: 0;
       pointer-events: none;
-      padding: 35px 22px calc(130px + env(safe-area-inset-bottom, 0px)) 22px;
+      padding: 35px 22px 115px 22px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -862,14 +859,13 @@
       text-align: left;
     }
 
-/* Barra Inferior Flotante protegida contra barras del sistema */
     .rsvp-bar {
       position: absolute;
       bottom: 0;
       left: 0;
       width: 100%;
-      padding: 12px 20px calc(24px + env(safe-area-inset-bottom, 0px)) 20px;
-      background: linear-gradient(180deg, rgba(252, 249, 246, 0) 0%, rgba(252, 249, 246, 0.95) 45%, #fcf9f6 100%);
+      padding: 15px 20px 20px 20px;
+      background: linear-gradient(180deg, rgba(252, 249, 246, 0) 0%, rgba(252, 249, 246, 0.96) 45%, #fcf9f6 100%);
       display: flex;
       justify-content: center;
       z-index: 20;
@@ -1273,7 +1269,7 @@
       </div>
 
       <div class="details-block">
-        <div class="details-date">DOMINGO, 14 DE FEBRERO 2027 • 4:00 PM</div>
+        <div class="details-date">DOMINGO, 14 DE FEBRERO 2027 • 3:30 PM</div>
         <div class="details-venue">Finca Lila</div>
         <div class="details-loc">Apaneca, Ahuachapán • El Salvador</div>
 
@@ -1346,7 +1342,7 @@
           <div class="timeline-item">
             <div class="timeline-icon-box">🥂</div>
             <div class="timeline-content">
-              <span class="timeline-time">4:00 PM</span>
+              <span class="timeline-time">3:30 PM</span>
               <div class="timeline-title">Bienvenida & Recepción</div>
             </div>
           </div>
@@ -1354,7 +1350,7 @@
           <div class="timeline-item">
             <div class="timeline-icon-box">💍</div>
             <div class="timeline-content">
-              <span class="timeline-time">4:30 PM</span>
+              <span class="timeline-time">4:00 PM</span>
               <div class="timeline-title">Ceremonia de Boda</div>
             </div>
           </div>
@@ -1461,7 +1457,7 @@
     /* =========================================================
        CONFIGURACIÓN DE LA BODA
        ========================================================= */
-    const WEDDING_DATE = new Date("February 14, 2027 16:00:00").getTime();
+    const WEDDING_DATE = new Date("February 14, 2027 15:30:00").getTime();
 
     // URL VINCULADA A TU APLICACIÓN DE GOOGLE APPS SCRIPT
     const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwFYMdCP-qPWCz-Sd4F9KLeMtQnMjyv7XBJxONyPUBJKmEuCBHii_EuqLXlZNSQlixN/exec";
